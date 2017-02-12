@@ -1,4 +1,4 @@
-## Vim plugins
+## Plugins para Vim
 
 > ### Pathogen
 
