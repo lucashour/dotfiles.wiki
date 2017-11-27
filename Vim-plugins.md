@@ -2,8 +2,10 @@
 
 > ### Pathogen
 
-```mkdir -p ~/.vim/autoload ~/.vim/bundle && \
-curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim```
+```
+mkdir -p ~/.vim/autoload ~/.vim/bundle && \
+curl -LSso ~/.vim/autoload/pathogen.vim https://tpo.pe/pathogen.vim
+```
 
 [https://github.com/tpope/vim-pathogen](https://github.com/tpope/vim-pathogen) 
 
